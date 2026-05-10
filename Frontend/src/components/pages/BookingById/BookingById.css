@@ -1,0 +1,64 @@
+.booking-by-id {
+  animation: pageEnter 0.5s ease;
+}
+
+.booking-by-id__header {
+  margin-bottom: 2rem;
+}
+
+.booking-by-id__title {
+  font-size: 2rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #e2e8f0, #a5b4fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 0.3rem;
+}
+
+.booking-by-id__desc {
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+.booking-by-id__search {
+  margin-bottom: 2rem;
+}
+
+.booking-by-id__search-form {
+  display: flex;
+  gap: 0.75rem;
+  max-width: 500px;
+}
+
+.booking-by-id__search-form .input-wrapper {
+  flex: 1;
+}
+
+.booking-by-id__error,
+.booking-by-id__empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+  gap: 1rem;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+}
+
+.booking-by-id__error-icon,
+.booking-by-id__empty-icon {
+  font-size: 3rem;
+}
+
+.booking-by-id__error-text {
+  color: #f87171;
+  font-size: 1rem;
+}
+
+.booking-by-id__empty-text {
+  color: #64748b;
+  font-size: 1rem;
+}
